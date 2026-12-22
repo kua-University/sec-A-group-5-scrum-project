@@ -8,6 +8,10 @@ int main() {
     
     cout << "Enter number of subjects: ";
     cin >> subjects;
+    if (subjects <= 0) {
+    cout << "Please enter a valid number of subjects." << endl;
+    return 1;
+}
 
     for (int i = 1; i <= subjects; i++) {
         cout << "Enter mark for subject " << i << ": ";
