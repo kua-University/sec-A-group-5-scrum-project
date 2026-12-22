@@ -24,7 +24,7 @@ To develop a simple software application that solves a real-world problem and pr
 ### Development Team 2
 - bereket Temesgen 
 - Abreham Besufkad
-
+- birhanu mangistu
 ## 5. Tools
 
 - Git and GitHub
