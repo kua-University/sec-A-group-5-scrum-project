@@ -1,3 +1,3 @@
 # Activity Diagram
 
-![Activity Diagram](activity-diagrams.jpg)
+![Activity Diagram](activity-diagram.png)

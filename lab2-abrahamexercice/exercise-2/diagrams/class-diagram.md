@@ -1,3 +1,3 @@
 # Class Diagram
 
-![Class Diagram](class-diagrams.jpg)
+![Class Diagram](class-diagram.png)
