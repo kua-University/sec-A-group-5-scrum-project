@@ -1,0 +1,19 @@
+{
+  "name": "exercise-2",
+  "version": "1.0.0",
+  "description": "The Software Development Life Cycle (SDLC) is a structured process used to develop high-quality software.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.10",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
