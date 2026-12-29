@@ -1,1 +1,3 @@
-![alt text](image-2.png)
+# Activity Diagram
+
+![Activity Diagram](activity-diagrams.jpg)
