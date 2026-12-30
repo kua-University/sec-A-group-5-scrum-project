@@ -7,7 +7,7 @@
 
 ## Overview
 
-I used a computer (PC or Mac) to complete a range of Software Engineering and Computing lab exercises, including working with Git and GitHub, drawing UML models, and using code editors and code linters. Using a desktop/laptop environment provided a much more direct and efficient workflow than mobile-first alternatives, though a few routine setup and workflow challenges still occurred.
+I used a computer to complete a range of Software Engineering and Computing lab exercises, including working with Git and GitHub, drawing UML models, and using code editors and code linters. Using a desktop/laptop environment provided a much more direct and efficient workflow than mobile-first alternatives, though a few routine setup and workflow challenges still occurred.
 
 ## Lab Exercises & Experience
 
